@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:00f5ff&height=200&section=header&text=Ayan%20Sen&fontSize=60&fontColor=00f5ff&animation=fadeIn)
 
@@ -262,4 +262,4 @@ LLMs & RAG
    ↓
 AI Agents & MCP
    ↓
-Building With AI
+Building With AI -->
